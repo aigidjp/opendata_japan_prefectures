@@ -60,9 +60,9 @@ The characteristics of the data for each prefecture are as follows:
 | Prefecture | Plane Rectangular CS Zone                 | EPSG Code                         |
 |------------|-------------------------------------------|-----------------------------------|
 | Tokyo      | JGD2011 / Japan Plane Rectangular CS IX   | [EPSG:6677](https://epsg.io/6677) |
-| Yamanashi  | JGD2011 / Japan Plane Rectangular CS VIII | [EPSG:6667](https://epsg.io/6676) |
-| Yamagata   | JGD2011 / Japan Plane Rectangular CS X    | [EPSG:6668](https://epsg.io/6678) |
-| Saitama    | JGD2011 / Japan Plane Rectangular CS IX   | [EPSG:6667](https://epsg.io/6677) |
+| Yamanashi  | JGD2011 / Japan Plane Rectangular CS VIII | [EPSG:6676](https://epsg.io/6676) |
+| Yamagata   | JGD2011 / Japan Plane Rectangular CS X    | [EPSG:6678](https://epsg.io/6678) |
+| Saitama    | JGD2011 / Japan Plane Rectangular CS IX   | [EPSG:6677](https://epsg.io/6677) |
 
 The Japanese Geodetic System Rectangular Plane Coordinate System is essential for local and regional mapping and surveying in Japan. Its division into zones, combined with the use of the Gauss-Krüger projection, ensures high accuracy in representing geographic positions.
 
